@@ -13,3 +13,4 @@ Global Freelancers Data Cleaning & Analysis
 ​Analysis: Used Pivot Tables and Charts to find the average hourly rate for each skill and see where most freelancers are located.
 
 Preview 
+![GlobalFreelance](Global_Freelance2.png) 
