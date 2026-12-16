@@ -14,3 +14,4 @@ Global Freelancers Data Cleaning & Analysis
 
 Preview 
 ![GlobalFreelance](Global_Freelance2.png) 
+![GlobalFreelance](Global_Freelance.png)  
